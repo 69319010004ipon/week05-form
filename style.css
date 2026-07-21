@@ -1,0 +1,12 @@
+*{box-sizing:border-box;font-family:Arial}
+body{background:#eef5ff;display:flex;justify-content:center;padding:30px}
+.container{width:700px}
+.card,.profile-card,.visitor{background:white;padding:25px;border-radius:20px;margin:15px 0;box-shadow:0 5px 15px #ccc}
+.profile-card{text-align:center}
+.profile-img{width:150px;height:150px;border-radius:50%}
+button{background:#155bd5;color:white;border:0;padding:10px 20px;border-radius:10px}
+input,textarea{width:100%;padding:10px;margin:8px 0}
+#skills span{background:#2765dc;color:white;padding:8px;border-radius:20px;margin:5px;display:inline-block}
+.hide{display:none}
+.dark{background:#222;color:white}
+.dark .card,.dark .profile-card,.dark .visitor{background:#333}
